@@ -1,0 +1,214 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - link "VIBE STROY — на главную" [ref=f4e5] [cursor=pointer]:
+          - /url: "#top"
+          - generic [aria-hidden] [ref=f4e6]:
+            - text: VIBE ST
+            - generic [ref=f4e8]:
+              - generic [ref=f4e9]: RO
+              - generic [ref=f4e10]: OR
+            - text: "Y"
+          - generic [aria-hidden] [ref=f4e11]:
+            - generic [ref=f4e12]: Архитектура и ремонт
+            - generic [ref=f4e13]: История вашего дома
+        - generic [ref=f4e14]:
+          - link "+7 (495) 128-44-90" [ref=f4e15] [cursor=pointer]:
+            - /url: tel:+74951284490
+          - button "Открыть меню" [ref=f4e16] [cursor=pointer]
+    - main [ref=f4e18]:
+      - region "VIBE STROY — Строим пространство, в котором начинается ваша история" [ref=f4e19]:
+        - generic [ref=f4e20]:
+          - generic:
+            - paragraph: VIBE STROY Москва и МО
+            - heading "VIBE STROY — Строим пространство, в котором начинается ваша история" [level=1]:
+              - generic: VIBE STROY —
+              - text: Строим пространство,
+              - generic: в котором начинается
+              - emphasis: ваша история
+            - link "Рассчитать смету" [ref=f4e21] [cursor=pointer]:
+              - /url: "#estimate"
+            - list:
+              - listitem:
+                - strong: 5 лет
+                - generic: Гарантия по договору
+              - listitem:
+                - strong: 24/7
+                - generic: Фотоотчёты
+              - listitem:
+                - strong: По этапам
+                - generic: Оплата после приёмки
+          - img "Гостиная с вечерним городом и контурной подсветкой потолка" [ref=f4e27]
+          - link "От бетона до жизни" [ref=f4e28] [cursor=pointer]:
+            - /url: "#film"
+      - region "От бетона до жизни" [ref=f4e32]:
+        - generic [ref=f4e33]:
+          - generic [ref=f4e34]:
+            - heading [level=2] [ref=f4e35]:
+              - text: От бетона
+              - emphasis [ref=f4e36]: до жизни
+            - paragraph [ref=f4e37]: Как меняется спальня от первых работ до вечернего света.
+          - generic "Таймлапс сборки спальни" [ref=f4e39]
+          - generic [ref=f4e40]:
+            - generic [ref=f4e41]:
+              - button "Воспроизвести таймлапс" [ref=f4e42] [cursor=pointer]
+              - generic [ref=f4e45]:
+                - generic [ref=f4e46]: Прогресс таймлапса
+                - slider "Прогресс таймлапса" [ref=f4e47] [cursor=pointer]: "0"
+              - status [ref=f4e48]: 0%
+            - generic "Этапы таймлапса" [ref=f4e49]:
+              - button "0% Коробка и паркет" [ref=f4e50] [cursor=pointer]:
+                - generic [ref=f4e51]: 0%
+                - text: Коробка и паркет
+              - button "35% Стеновые панели" [ref=f4e52] [cursor=pointer]:
+                - generic [ref=f4e53]: 35%
+                - text: Стеновые панели
+              - button "70% Мебель и текстиль" [ref=f4e54] [cursor=pointer]:
+                - generic [ref=f4e55]: 70%
+                - text: Мебель и текстиль
+              - button "100% Вечерний LED-свет" [ref=f4e56] [cursor=pointer]:
+                - generic [ref=f4e57]: 100%
+                - text: Вечерний LED-свет
+      - region "Войдите в интерьер" [ref=f4e58]:
+        - generic [ref=f4e59]:
+          - generic [ref=f4e60]:
+            - heading [level=2] [ref=f4e61]:
+              - text: Войдите
+              - emphasis [ref=f4e62]: в интерьер
+            - paragraph [ref=f4e63]: Выберите помещение на 3D-плане и осмотритесь внутри.
+            - generic [ref=f4e64]:
+              - button "01 Спальня и гардероб" [ref=f4e65] [cursor=pointer]:
+                - generic [ref=f4e66]: "01"
+                - text: Спальня и гардероб
+              - button "02 Кухня и гостиная" [ref=f4e70] [cursor=pointer]:
+                - generic [ref=f4e71]: "02"
+                - text: Кухня и гостиная
+              - button "03 Санузел и душевая" [ref=f4e75] [cursor=pointer]:
+                - generic [ref=f4e76]: "03"
+                - text: Санузел и душевая
+          - generic [ref=f4e82]:
+            - img "Вид сверху на планировку квартиры" [ref=f4e83]
+            - button "Спальня и гардероб" [ref=f4e84] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f4e85]: "01"
+            - button "Кухня и гостиная" [ref=f4e86] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f4e87]: "02"
+            - button "Санузел и душевая" [ref=f4e88] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f4e89]: "03"
+      - generic [ref=f4e91]:
+        - region "Инженерия в деталях" [ref=f4e92]:
+          - heading [level=2] [ref=f4e93]:
+            - text: Инженерия
+            - emphasis [ref=f4e94]: в деталях
+          - img "Душевая с тёплой подсветкой и облицовкой керамогранитом" [ref=f4e96]
+          - generic [ref=f4e97]:
+            - group [ref=f4e98]:
+              - generic "Сантехника и коллекторы" [ref=f4e99] [cursor=pointer]
+              - paragraph [ref=f4e103]: Разводим отдельную линию к каждому прибору и опрессовываем трубы перед закрытием.
+            - group [ref=f4e104]:
+              - generic "Электрика и свет" [ref=f4e105] [cursor=pointer]
+            - group [ref=f4e107]:
+              - generic "Плитка и запил 45°" [ref=f4e108] [cursor=pointer]
+        - region "Калькулятор сметы" [ref=f4e110]:
+          - generic [ref=f4e111]:
+            - heading [level=2] [ref=f4e112]:
+              - text: Калькулятор
+              - emphasis [ref=f4e113]: сметы
+            - generic [ref=f4e114]:
+              - generic [ref=f4e115]:
+                - group "Тип объекта" [ref=f4e116]:
+                  - generic [ref=f4e118]:
+                    - generic [ref=f4e119] [cursor=pointer]:
+                      - radio "Новостройка" [checked] [ref=f4e120]
+                      - generic [ref=f4e121]: Новостройка
+                    - generic [ref=f4e122] [cursor=pointer]:
+                      - radio "Вторичка" [ref=f4e123]
+                      - generic [ref=f4e124]: Вторичка
+                - generic [ref=f4e125]:
+                  - generic [ref=f4e126]:
+                    - generic [ref=f4e127]: Площадь квартиры
+                    - status [ref=f4e128]: 65 м²
+                  - slider "Площадь квартиры" [ref=f4e129] [cursor=pointer]: "65"
+                  - generic [aria-hidden] [ref=f4e130]:
+                    - generic [ref=f4e131]: 28 м²
+                    - generic [ref=f4e132]: 160 м²
+                - group "Класс ремонта" [ref=f4e133]:
+                  - generic [ref=f4e135]:
+                    - generic [ref=f4e136] [cursor=pointer]:
+                      - radio "Базовый от 14 500 ₽/м²" [ref=f4e137]
+                      - generic [ref=f4e138]: Базовый
+                      - generic [ref=f4e139]: от 14 500 ₽/м²
+                    - generic [ref=f4e140] [cursor=pointer]:
+                      - radio "Бизнес от 21 000 ₽/м²" [checked] [ref=f4e141]
+                      - generic [ref=f4e142]: Бизнес
+                      - generic [ref=f4e143]: от 21 000 ₽/м²
+                    - generic [ref=f4e144] [cursor=pointer]:
+                      - radio "Дизайнерский от 29 500 ₽/м²" [ref=f4e145]
+                      - generic [ref=f4e146]: Дизайнерский
+                      - generic [ref=f4e147]: от 29 500 ₽/м²
+                - group "Дополнительные опции" [ref=f4e148]:
+                  - generic [ref=f4e150]:
+                    - generic [ref=f4e151] [cursor=pointer]:
+                      - checkbox "Дизайн-проект +2 600 ₽/м²" [ref=f4e152]
+                      - generic [ref=f4e153]: Дизайн-проект
+                      - generic [ref=f4e154]: +2 600 ₽/м²
+                    - generic [ref=f4e155] [cursor=pointer]:
+                      - checkbox "Шумоизоляция контура +2 100 ₽/м²" [ref=f4e156]
+                      - generic [ref=f4e157]: Шумоизоляция контура
+                      - generic [ref=f4e158]: +2 100 ₽/м²
+                    - generic [ref=f4e159] [cursor=pointer]:
+                      - checkbox "Тёплый пол и трековый свет +1 700 ₽/м²" [ref=f4e160]
+                      - generic [ref=f4e161]: Тёплый пол и трековый свет
+                      - generic [ref=f4e162]: +1 700 ₽/м²
+                    - generic [ref=f4e163] [cursor=pointer]:
+                      - checkbox "Комплектация чистовыми материалами +1 300 ₽/м²" [ref=f4e164]
+                      - generic [ref=f4e165]: Комплектация чистовыми материалами
+                      - generic [ref=f4e166]: +1 300 ₽/м²
+              - generic [ref=f4e167]:
+                - generic [ref=f4e168]:
+                  - heading "Предварительная смета" [level=3] [ref=f4e169]
+                  - paragraph [ref=f4e170]:
+                    - generic [ref=f4e171]: от
+                    - text: 1 365 000 ₽
+                  - generic [ref=f4e172]:
+                    - generic [ref=f4e173]:
+                      - term [ref=f4e174]: Стоимость за 1 м²
+                      - definition [ref=f4e175]: 21 000 ₽
+                    - generic [ref=f4e176]:
+                      - term [ref=f4e177]: Ориентировочный срок
+                      - definition [ref=f4e178]: от 75 раб. дн.
+                - generic [ref=f4e179]:
+                  - generic [ref=f4e180]:
+                    - text: Ваше имя
+                    - textbox "Ваше имя" [ref=f4e181]:
+                      - /placeholder: Имя
+                  - generic [ref=f4e182]:
+                    - text: Телефон
+                    - textbox "Телефон" [ref=f4e183]:
+                      - /placeholder: +7 (___) ___-__-__
+                - group "Куда отправить смету" [ref=f4e184]:
+                  - generic [ref=f4e186]:
+                    - generic [ref=f4e187] [cursor=pointer]:
+                      - radio "Telegram" [checked] [ref=f4e188]
+                      - generic [ref=f4e189]: Telegram
+                    - generic [ref=f4e190] [cursor=pointer]:
+                      - radio "WhatsApp" [ref=f4e191]
+                      - generic [ref=f4e192]: WhatsApp
+                - button "Получить смету в мессенджер" [ref=f4e193] [cursor=pointer]
+    - contentinfo [ref=f4e197]:
+      - generic [ref=f4e198]:
+        - link "VIBE STROY — на главную" [ref=f4e199] [cursor=pointer]:
+          - /url: "#top"
+          - generic [aria-hidden] [ref=f4e200]:
+            - text: VIBE ST
+            - generic [ref=f4e202]:
+              - generic [ref=f4e203]: RO
+              - generic [ref=f4e204]: OR
+            - text: "Y"
+          - generic [aria-hidden] [ref=f4e205]:
+            - generic [ref=f4e206]: Архитектура и ремонт
+            - generic [ref=f4e207]: История вашего дома
+        - paragraph [ref=f4e208]: Ремонт квартир под ключ в Москве и МО
+        - link "+7 (495) 128-44-90" [ref=f4e209] [cursor=pointer]:
+          - /url: tel:+74951284490
+  - alert [ref=f4e210]
